@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PLN Smart Energy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ================= WELCOME SCREEN ================= -->
+
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <div class="welcome-logo">⚡</div>
+
+            <h1>Program Magang Mandiri</h1>
+
+            <p>PT PLN (Persero) UP3 Surakarta</p>
+
+            <div class="loading-bar">
+                <div class="loading-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+        <div class="logo">⚡ PLN UP3</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li>
+                    <a href="#home"> Beranda </a>
+                </li>
+
+                <li>
+                    <a href="#divisi"> Divisi Magang </a>
+                </li>
+
+                <li>
+                    <a href="#layanan"> Benefit </a>
+                </li>
+
+                <li>
+                    <a href="#tentang"> Tentang </a>
+                </li>
+
+                <li>
+                    <a href="#timeline"> Timeline </a>
+                </li>
+
+                <li>
+                    <a href="#faq"> FAQ </a>
+                </li>
+
+                <li>
+                    <a href="#kontak"> Kontak </a>
+                </li>
+            </ul>
+        </nav>
+
+        <button class="login-btn" onclick="openLogin()">Masuk</button>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <div class="badge">⚡ Program Magang Mandiri PLN UP3 Surakarta</div>
+
+            <h1>Bangun Pengalaman Magang Bersama PT PLN (Persero)</h1>
+
+            <p>
+                Program Magang Mandiri PT PLN (Persero) UP3 Surakarta memberikan
+                kesempatan bagi mahasiswa untuk belajar langsung di lingkungan kerja
+                profesional dan modern.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn">Program Magang</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h2>8</h2>
+                    <span>Divisi Magang</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="illustration-card">
+                <video autoplay muted loop playsinline class="hero-card-video">
+                    <source src="./video/hero.mp4" type="video/mp4">
+                </video>
+
+                <div class="video-card-overlay"></div>
+
+                <div class="video-badge">⚡ PT PLN (Persero) UP3 Surakarta</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= DIVISI MAGANG ================= -->
+
+    <section class="services" id="divisi">
+        <div class="section-title">
+            <span>Bagian Magang</span>
+
+            <h2>Pilih dan Pelajari Setiap Bagian</h2>
+        </div>
+
+        <div class="division-wrapper">
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Perencanaan
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Bertanggungjawab dalam Mapping Data Jaringan dan Pelanggan
+                        yang berfokus pada penggambaran dan pemetaan aset
+                        ketenagalistrikan seperti tiang, gardu, trafo, dan jaringan
+                        distribusi guna mendukung keakuratan data operasional
+                        perusahaan.
+
+                        Selain itu, melalui bagian Perencanaan Sistem melakukan
+                        perencanaan pengembangan sistem distribusi, analisis
+                        kebutuhan jaringan, serta evaluasi operasional untuk
+                        mendukung keandalan pelayanan kelistrikan, kepatuhan,
+                        manajemen risiko dan monitoring.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Jaringan
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Melaksanakan pengawasan dan pengendalian operasional
+                        jaringan distribusi tenaga listrik melalui bagian Operasi
+                        Distribusi yang mencakup monitoring sistem distribusi dan
+                        penanganan gangguan jaringan.
+
+                        Selain itu, melalui bagian Pemeliharaan Distribusi, divisi
+                        ini melakukan inspeksi, pemeliharaan, dan perbaikan jaringan
+                        guna menjaga keandalan sistem distribusi serta menjaga
+                        kontinuitas kelistrikan pelanggan VIP agar tidak terjadi
+                        pemadaman.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Transaksi Energi Listrik
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Melaksanakan pengelolaan dan validasi data penggunaan energi
+                        listrik pelanggan melalui monitoring pemakaian energi
+                        listrik dan administrasi transaksi tenaga listrik antar UP3
+                        dan ULP.
+
+                        Selain itu, divisi ini melakukan pemeriksaan,
+                        pemeliharaan, dan penggantian alat ukur transaksi energi
+                        listrik guna memastikan akurasi pengukuran penggunaan
+                        listrik pelanggan serta monitoring potensi kehilangan energi
+                        listrik teknis maupun non teknis.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Niaga dan Pemasaran
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Melaksanakan pelayanan pelanggan melalui pengembangan
+                        layanan, perubahan daya, administrasi layanan pelanggan,
+                        serta penanganan pengaduan niaga guna meningkatkan kualitas
+                        pelayanan ketenagalistrikan.
+
+                        Selain itu, divisi ini melakukan pemasangan baru dan
+                        pemasaran produk ketenagalistrikan perusahaan melalui
+                        pengelolaan layanan retail dan sosialisasi program
+                        perusahaan kepada stakeholder.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Konstruksi
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Melaksanakan pembangunan dan pengembangan infrastruktur
+                        ketenagalistrikan serta pengelolaan kebutuhan logistik
+                        operasional perusahaan.
+
+                        Divisi ini juga melakukan penyimpanan barang- barang material ,
+                        distribusi material, alat- alat kelistrikan dan peralatan operasional,
+                        serta monitoring persediaan barang guna mendukung kelancaran kegiatan konstruksi dan
+                        operasional perusahaan.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Keuangan dan Umum
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Melaksanakan pengelolaan administrasi dan tata kelola
+                        keuangan perusahaan melalui pengelolaan anggaran,
+                        administrasi pembayaran, pencatatan transaksi perusahaan,
+                        serta penyusunan laporan keuangan.
+
+                        Selain itu, divisi ini melakukan pengelolaan administrasi
+                        perkantoran, pengarsipan dokumen, pengelolaan aset dan
+                        inventaris perusahaan, administrasi kepegawaian, serta
+                        penyediaan sarana dan prasarana operasional perusahaan.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian Pengadaan
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Bertanggung jawab dalam proses penyediaan barang dan jasa
+                        perusahaan guna mendukung kebutuhan operasional dan pembangunan
+                        infrastruktur ketenagalistrikan.
+
+                        Kegiatan yang dilakukan meliputi perencanaan kebutuhan material,
+                        pelaksanaan proses pengadaan dan administrasi vendor, pengelolaan
+                        dokumen pengadaan, serta pengawasan distribusi barang sesuai prinsip
+                        transparansi, efektivitas, dan tata kelola perusahaan yang baik
+                        untuk mendukung kelancaran operasional perusahaan.
+                    </p>
+                </div>
+
+            </div>
+            <div class="division-card reveal">
+
+                <button class="division-btn">
+
+                    ⚡ Bagian K3L (Keselamatan, Kesehatan Kerja, dan Lingkungan)
+
+                    <span>⌄</span>
+
+                </button>
+
+                <div class="division-content">
+                    <p>
+                        Bertanggung jawab dalam penerapan dan pengawasan standar keselamatan kerja,
+                        kesehatan kerja, dan pengelolaan lingkungan pada kegiatan operasional perusahaan.
+
+                        Kegiatan yang dilakukan meliputi pemantauan penerapan keselamatan kerja,
+                        pengawasan penggunaan alat pelindung diri (APD), program pengelolaan kesehatan kerja,
+                        serta pengendalian dampak lingkungan guna menciptakan lingkungan kerja yang aman, sehat,
+                        dan sesuai dengan standar operasional serta regulasi yang berlaku.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= BENEFIT ================= -->
+
+    <section class="services" id="layanan">
+        <div class="section-title">
+            <span>Benefit Program</span>
+
+            <h2>Pengalaman & Skill Untuk Masa Depan Karir</h2>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card reveal">
+                <div class="icon">💼</div>
+
+                <h3>Pengalaman Industri</h3>
+
+                <p>
+                    Belajar langsung di lingkungan kerja profesional PT PLN (Persero).
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">👨‍💻</div>
+
+                <h3>Pengembangan Skill</h3>
+
+                <p>Meningkatkan kemampuan teknis, komunikasi, dan teamwork.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">🤝</div>
+
+                <h3>Relasi Profesional</h3>
+
+                <p>
+                    Membangun koneksi dan pengalaman bersama mentor profesional PLN.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">📜</div>
+
+                <h3>Sertifikat Magang</h3>
+
+                <p>Mendapatkan sertifikat resmi setelah program selesai.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about-section" id="tentang">
+        <div class="section-title">
+            <span>Tentang Magang </span>
+
+            <h2>Informasi Tujuan Magang</h2>
+        </div>
+
+        <div class="about-card reveal">
+            <h3>🎯 Tujuan Program</h3>
+
+            <p>
+                Memberikan pengalaman kerja nyata kepada mahasiswa dalam lingkungan
+                profesional PT PLN (Persero).
+            </p>
+        </div>
+
+        <div class="about-card reveal">
+            <h3>🌱 Pengembangan Karir</h3>
+
+            <p>
+                Membantu peserta meningkatkan kompetensi dan kesiapan memasuki dunia
+                kerja industri modern.
+            </p>
+        </div>
+
+        <div class="about-card reveal">
+            <h3>⚡ Lingkungan Profesional</h3>
+
+            <p>
+                Belajar langsung bersama mentor dan tim profesional PLN UP3
+                Surakarta.
+            </p>
+        </div>
+        </div>
+    </section>
+
+    <!-- ================= TIMELINE ================= -->
+
+    <section class="services" id="timeline">
+        <div class="section-title">
+            <span>Proses Mengikuti Magang</span>
+
+            <h2>Tahapan Program Magang Mandiri</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card reveal">
+                <div class="icon">1️⃣</div>
+
+                <h3>Pengajuan Berkas</h3>
+
+                <p>
+                    Mahasiswa mengirimkan berkas administrasi dan persyaratan
+                    magang kepada pihak PLN UP3 Surakarta.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">2️⃣</div>
+
+                <h3>Seleksi Berkas</h3>
+
+                <p>
+                    Tim PLN melakukan proses verifikasi dan seleksi dokumen
+                    yang telah dikirimkan peserta.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">3️⃣</div>
+
+                <h3>Konfirmasi Divisi</h3>
+
+                <p>
+                    Peserta akan mendapatkan informasi terkait ketersediaan
+                    dan penempatan divisi magang.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">4️⃣</div>
+
+                <h3>Pengumuman Magang</h3>
+
+                <p>
+                    Peserta yang lolos akan menerima pengumuman resmi dan
+                    jadwal pelaksanaan magang.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+
+    <section class="services" id="faq">
+        <div class="section-title">
+            <span>Pertanyaan Umum</span>
+
+            <h2>FAQ Program Magang Mandiri</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card reveal">
+                <div class="icon">📄</div>
+
+                <h3>Berkas yang Dikirimkan</h3>
+
+                <p>
+                    • CV <br>
+                    • Proposal Magang <br>
+                    • Surat Rekomendasi / Pengantar dari Kampus
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">💰</div>
+
+                <h3>Apakah Magang Berbayar?</h3>
+
+                <p>
+                    Program Magang Mandiri PLN UP3 Surakarta bersifat
+                    <b>Unpaid</b>.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">📅</div>
+
+                <h3>Minimal Durasi Magang</h3>
+
+                <p>
+                    Pengajuan durasi program magang minimal
+                    <b>1 bulan</b>.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">🔄</div>
+
+                <h3>Perpanjangan Magang</h3>
+
+                <p>
+                    Durasi magang dapat diperpanjang sesuai
+                    persetujuan perusahaan.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">🏢</div>
+
+                <h3>Sistem Kerja</h3>
+
+                <p>
+                    Kegiatan program magang dilaksanakan secara
+                    <b>Full Onsite</b>.
+                </p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="icon">⏰</div>
+
+                <h3>Jam Kerja & Dresscode</h3>
+
+                <p>
+                    Senin – Kamis : 07.30 – 16.00 WIB <br></br>
+                    Jumat : 07.00 – 16.00 WIB<br></br>
+                    Dresscode: Bebas Formal memakai almamater kampus
+
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+
+    <section class="contact-section" id="kontak">
+        <div class="contact-box reveal">
+            <span>Hubungi Kami</span>
+
+            <h2>PT PLN (Persero) UP3</h2>
+
+            <h2>Surakarta</h2>
+
+            <p>Instagram : @plnsurakarta_id</p>
+            <p>X : @pln_123</p>
+            <p>Telepon : (0271)123</p>
+            <p>
+                Alamat : Jl. Slamet Riyadi No.468, Purwosari, Kec. Laweyan, Kota
+                Surakarta, Jawa Tengah 57142
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="login-overlay" id="loginOverlay"></div>
+
+    <div class="login-modal" id="loginModal">
+        <div id="loginContent">
+
+            <h2>Masuk</h2>
+
+            <p>
+                Silahkan masuk untuk mengakses
+                Program Magang Mandiri PLN UP3 Surakarta.
+            </p>
+
+            <input type="text" placeholder="Masukkan Email">
+
+            <input type="password" placeholder="Masukkan Password">
+
+            <button class="login-submit" onclick="loginSuccess()">
+                Masuk
+            </button>
+
+            <div class="social-divider">
+                <span>atau lanjut dengan</span>
+            </div>
+
+            <div class="social-login">
+
+                <button class="social-btn google-btn" onclick="loginSuccess()">
+
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+                        class="social-logo">
+
+                    Masuk dengan Google
+
+                </button>
+
+                <button class="social-btn x-btn" onclick="loginSuccess()">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/X_logo_2023_original.svg"
+                        class="social-logo x-logo">
+
+                    Masuk dengan X
+
+                </button>
+
+                <button class="social-btn facebook-btn" onclick="loginSuccess()">
+
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg"
+                        class="social-logo">
+
+                    Masuk dengan Facebook
+
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="notif" id="notif">
+        <p id="notifText"></p>
+
+        <button onclick="closeNotif()">OK</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
